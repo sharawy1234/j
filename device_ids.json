@@ -1279,9 +1279,11 @@
   "mahmoud.aly41@outlook.com": {
     "deviceId": "8135a0a67a36ac9d",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMEECAQAwEwYHKoZIzj0CAQYIKoZIzj0DAQcEJzAlAgEBBCAaGZHHEO1jkW+7vAi6\nLPhM9aTga0N0RxspTtq+OUoe/g==\n-----END PRIVATE KEY-----\n"
-  }
-,  "ELSAYED.ABOUELKHEIR@outlook.com": {
+  },  "ELSAYED.ABOUELKHEIR@outlook.com": {
     "deviceId": "05e4998e94fa2aa1",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgU5ecl1h5iAh1CNcq\n/1ZtelJR1xZc0F161xU1mnkZHFyhRANCAARZymg4bIEhfa3s7SVZZq23sHVwxuF6\nt50E4hU6tb7Cv4gGKtkGKgzOfWCNufcKA5URG6XWhFOXtCvvxsKFKDum\n-----END PRIVATE KEY-----"
+  },  "IslamSenousy58@outlook.com": {
+    "deviceId": "f06f424df808e92c",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgKuOSSWd8/U7la3js\n5QvO9BchYeEB/6S5e2fk4/FZDz6hRANCAAR2Rum3dTRnAs4doSdc0etnjbXirCx4\n7yMqknMdJWhx0SSbNQcopmmp/NVAtcyY5ZervmUh5qNMq0L42Mq4bzSS\n-----END PRIVATE KEY-----"
   }
 }
