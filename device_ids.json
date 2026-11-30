@@ -1306,4 +1306,8 @@
     "deviceId": "9457f6ecb313b0bb",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgfFOLREEGftKv0JQV\nffiML40/02lI8SD6EY5R6UkjfDuhRANCAAQUdowozsdsJAWCzMJ7vGrDfOXJfsE7\nU5nUD9NRQyhdNohxUfkFnQ9fEsnjH+HYbnl4SeNNyDt0BCNdBI0WatDg\n-----END PRIVATE KEY-----"
   }
+,  "alyelfadaly1@outlook.com": {
+    "deviceId": "726b719a462a276f",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgiYFJs5uER6aYNGZN\nL8DpWkbwQ+G7gXCauvVq3csxasChRANCAASMV3cws0KCqhCR4Vb+moYPtIIU+m7u\njLmOOvKCZf9Cn9SgRGZdW79jYoBsDo2VZRCsnMuf4y2b255DxymE/iGT\n-----END PRIVATE KEY-----"
+  }
 }
