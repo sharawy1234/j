@@ -1280,4 +1280,8 @@
     "deviceId": "8135a0a67a36ac9d",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMEECAQAwEwYHKoZIzj0CAQYIKoZIzj0DAQcEJzAlAgEBBCAaGZHHEO1jkW+7vAi6\nLPhM9aTga0N0RxspTtq+OUoe/g==\n-----END PRIVATE KEY-----\n"
   }
+,  "ELSAYED.ABOUELKHEIR@outlook.com": {
+    "deviceId": "05e4998e94fa2aa1",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgU5ecl1h5iAh1CNcq\n/1ZtelJR1xZc0F161xU1mnkZHFyhRANCAARZymg4bIEhfa3s7SVZZq23sHVwxuF6\nt50E4hU6tb7Cv4gGKtkGKgzOfWCNufcKA5URG6XWhFOXtCvvxsKFKDum\n-----END PRIVATE KEY-----"
+  }
 }
