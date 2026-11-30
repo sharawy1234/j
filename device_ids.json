@@ -1314,4 +1314,8 @@
     "deviceId": "fa2f48e200a6451e",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgLo5WkYsS/AWlm5Y/\nVBVjQRfnL7zvC2qCGExIAmT6SMKhRANCAASKNdyzNFre+71bSZFudJg2snE28L7J\nnd6mOC/xvSMSw6BlV3QD8XlPM/l0W9Hf/82qA4R6ZZZKlWbxrCo4fio5\n-----END PRIVATE KEY-----"
   }
+,  "mostafa.oraby2026@outlook.com": {
+    "deviceId": "125a638adb2a198e",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgYINvxgy+mWdExH3z\nrkl+D9te/g2Mms/bwFubZ+1OiRKhRANCAATg+rarxp3id33g4HM8VoiEJhR3v8aq\nvrv0im7BbZ/h0QqJvddTvtZ5qXvFMWTkdcT+JCwScDbxH7v4zDw8ckAc\n-----END PRIVATE KEY-----"
+  }
 }
