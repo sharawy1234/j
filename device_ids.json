@@ -1302,4 +1302,8 @@
     "deviceId": "d8a254a3ef78df39",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgixN2XYg5Sq5FBRIk\n6LFvkSlklKCV9jml1bvZakJYuVehRANCAASMydKqNsBrSP3F6zC1q2Bn5rrjHjqb\n9B6vKa7mz4PkAdrnQnwHrSc3wTF4kVOUz6ONg56ym+rXiTn6sphNEHcg\n-----END PRIVATE KEY-----"
   }
+,  "Bataarashed3@gmail.com": {
+    "deviceId": "9457f6ecb313b0bb",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgfFOLREEGftKv0JQV\nffiML40/02lI8SD6EY5R6UkjfDuhRANCAAQUdowozsdsJAWCzMJ7vGrDfOXJfsE7\nU5nUD9NRQyhdNohxUfkFnQ9fEsnjH+HYbnl4SeNNyDt0BCNdBI0WatDg\n-----END PRIVATE KEY-----"
+  }
 }
