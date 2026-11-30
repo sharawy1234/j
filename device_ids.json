@@ -1291,5 +1291,8 @@
   },  "mahmoudzafer@hotmail.com": {
     "deviceId": "7147721e82fc7163",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgwcDWh3TgU3PdVuRU\n24DiP7gDxFcUu3JtXktavF+ods2hRANCAAShg4rQAjXB1IeLZBgzVCdvnwQj+zXj\n6zgncWl+OPK0TivxWpAfKhn/LQiUtRQmAgxwxGD4I9j76YaDskzQVif7\n-----END PRIVATE KEY-----"
+  },  "hendzalaat@outlook.com": {
+    "deviceId": "a26edad3a348ea70",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMEECAQAwEwYHKoZIzj0CAQYIKoZIzj0DAQcEJzAlAgEBBCDF4ifpb0BmHz9WgKWx\nVDnCYS0j5Z9K160s69WqYMfC+w==\n-----END PRIVATE KEY-----\n"
   }
 }
