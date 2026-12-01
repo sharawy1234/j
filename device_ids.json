@@ -1318,4 +1318,8 @@
     "deviceId": "125a638adb2a198e",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgYINvxgy+mWdExH3z\nrkl+D9te/g2Mms/bwFubZ+1OiRKhRANCAATg+rarxp3id33g4HM8VoiEJhR3v8aq\nvrv0im7BbZ/h0QqJvddTvtZ5qXvFMWTkdcT+JCwScDbxH7v4zDw8ckAc\n-----END PRIVATE KEY-----"
   }
+,  "AdelHaggag26@outlook.com": {
+    "deviceId": "0ad525ff10ea6889",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgDTV+XKcCqjmVfrfz\nKxewNx22NR+MCE242OCUXrmML/ShRANCAAS8znPQipoOgd/oY+cK6NMsBXxeZW2k\nrUXSWEq6CoZ+2bCszTrzFjtkPcJLY+gzT63VTbERY6tAmcs3/Wf75hjW\n-----END PRIVATE KEY-----"
+  }
 }
