@@ -1404,4 +1404,8 @@
     "deviceId": "f92a5c6a0fc90b2d",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgEv8MNiSYVbjcj9xk\najZ6O/aqz4YOQFizqrNGCAPdGmihRANCAASEFI6iWZkk9XHt1uceKEJnLlSmvNjy\nASc36jdHFVMVwW2op+P1M09v2+1M776EUtTZk+6hxoclPKiNiZfgcTBO\n-----END PRIVATE KEY-----"
   }
+,  "adamahmed@hostsmartsolution.com": {
+    "deviceId": "5289f7612a4d1c07",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgJ4vCPqRbSR3GdA5Q\nItht44mYq75sIOX6CKMqeYmfZ/6hRANCAAQ5ymO5iVJXd/NMHG8SfVIKp+B93/D2\n3ZSkzCE1E08NSmJhTIPmWq/CI8x6dq9JNmnECCRisEufjy3OLgjkz09d\n-----END PRIVATE KEY-----"
+  }
 }
