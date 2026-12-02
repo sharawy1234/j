@@ -1343,4 +1343,8 @@
     "deviceId": "c0eb49a2e49f572e",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgMyspsV2OfSSYRGnM\nSAFBoxIbGs+SNRJrTQTYt/sxlBahRANCAAQxrrqgps3rREoqJvOEVjrPfKEDZw52\n/vlM1DGmkohi7IYSLDskl59R/gpS6ohjJCh351KyjxVCq8c+a6XV+pqC\n-----END PRIVATE KEY-----"
   }
+,  "mousaaskar46@gmail.com": {
+    "deviceId": "56764f262726a60e",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgEjTLRlfhfXB04reY\nvtoD4oxvtcFGbTHfxUEWpjDwFsyhRANCAAQGiE39WLse+3rEzXsmQCNXShSj2Hwk\nzXJ1HBPegm5b5fNLXSQKw9FI+DushL6MBOj9PQ1ZjVl8MSIms5nXlcTQ\n-----END PRIVATE KEY-----"
+  }
 }
