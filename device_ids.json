@@ -1367,4 +1367,8 @@
     "deviceId": "c68f34aa42ffcd30",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgaUf+3F85F8clH1At\nP9p9z8d2Z5KtGH93cpLu7Ip5X+mhRANCAAS5LojQusQE30YaD2zbkeu7zWlsH3jE\nqo3yYWf85QFziJVVRnFdi9d88qbHfjQO1064kc/CQI6rnQxM84vxioeP\n-----END PRIVATE KEY-----"
   }
+,  "mohamedabdelgawwad16@gmail.com": {
+    "deviceId": "e649833c3f0d0e09",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgfmi6jeZz3xtXlnm7\ndUBZr4eX6Gmmg1FcYeAAjheAzlChRANCAAR5GQADk7pLiQ7rQ76lyqYEBEJw+V5g\nMyBvgyMSXgfJZpXdlk28qQ0gDzf25+xD5Fo6Y9kqU373zwjcz3WTbYYu\n-----END PRIVATE KEY-----"
+  }
 }
