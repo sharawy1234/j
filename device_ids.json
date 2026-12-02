@@ -1384,4 +1384,8 @@
     "deviceId": "4bd531058ddb27f9",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgS98eQVOD4oMgcEtb\nNlgTw+15YtQPfm0wEcdfB9klrVGhRANCAAQXuul0JTE27kLIyw15QceDTnqIuQaS\nIJLvuSn3epGy+V5lTYEJhF8jiad7wX9NRT99t5LX8lm7amZqATkQo1h9\n-----END PRIVATE KEY-----"
   }
+,  "elsayedeldamnhouri@gmail.com": {
+    "deviceId": "911bcdc5c51d65b3",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgorUPNlUD1Yf4iG4o\nDYFQEidaoKExFRNN/i4jK7XgThuhRANCAASTzTzY400Qj0vYtU9+F0aUmp+vgf2z\n1LeW963vUgAK+nHwfpCiNO34AsqDSwbjkyL6CT1g1jqDaomtaXRrzvCE\n-----END PRIVATE KEY-----"
+  }
 }
