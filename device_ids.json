@@ -1396,4 +1396,12 @@
     "deviceId": "4a767028abc80ad0",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgL/7I0b8YtzHzNS4Y\nXLZM6afavxbuebvoPwO14227I3yhRANCAASQnVjwZE15TkxZ5VsfW1pDpoZu+8Yl\nYIo4C6b567So2wx0cKfbpRPfLiukO9kuXvX45dPsMQCG9Z1nzRz9CBJQ\n-----END PRIVATE KEY-----"
   }
+,  "khallaf20201@outlook.sa": {
+    "deviceId": "17c66a58ed40f44b",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgam7wQAEZlTn6JSut\nr2wWDx6MSomB/J9aNaUGQYAtRJyhRANCAASGa0m2/re8oZpfL4IE4BwHOKP59F3W\ntkxM0Tswd8PoFjCX/LA0y4E5gWyaf9AgtO9Yg1XFGJgB70qRVSh31Ypw\n-----END PRIVATE KEY-----"
+  }
+,  "mohamedbaizak133@gmail.com": {
+    "deviceId": "f92a5c6a0fc90b2d",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgEv8MNiSYVbjcj9xk\najZ6O/aqz4YOQFizqrNGCAPdGmihRANCAASEFI6iWZkk9XHt1uceKEJnLlSmvNjy\nASc36jdHFVMVwW2op+P1M09v2+1M776EUtTZk+6hxoclPKiNiZfgcTBO\n-----END PRIVATE KEY-----"
+  }
 }
