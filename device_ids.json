@@ -1392,4 +1392,8 @@
     "deviceId": "7fbd72bd113f36af",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgaqcBmiwj4ZMNOYl2\nXpiwIB3YEb7HTX1VCqBm6nZIrP6hRANCAAQLceCQ6HUBAbzuVQs2/EzvD59L1saf\n64/2XWwgmoQIpz9RzJfv9BCETux5EFkfeoyCg0A3+jbTZNESm+jeVp55\n-----END PRIVATE KEY-----"
   }
+,  "karimzayed@outlook.sa": {
+    "deviceId": "4a767028abc80ad0",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgL/7I0b8YtzHzNS4Y\nXLZM6afavxbuebvoPwO14227I3yhRANCAASQnVjwZE15TkxZ5VsfW1pDpoZu+8Yl\nYIo4C6b567So2wx0cKfbpRPfLiukO9kuXvX45dPsMQCG9Z1nzRz9CBJQ\n-----END PRIVATE KEY-----"
+  }
 }
