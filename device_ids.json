@@ -1388,4 +1388,8 @@
     "deviceId": "911bcdc5c51d65b3",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgorUPNlUD1Yf4iG4o\nDYFQEidaoKExFRNN/i4jK7XgThuhRANCAASTzTzY400Qj0vYtU9+F0aUmp+vgf2z\n1LeW963vUgAK+nHwfpCiNO34AsqDSwbjkyL6CT1g1jqDaomtaXRrzvCE\n-----END PRIVATE KEY-----"
   }
+,  "mostafaelfaramawy@outlook.sa": {
+    "deviceId": "7fbd72bd113f36af",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgaqcBmiwj4ZMNOYl2\nXpiwIB3YEb7HTX1VCqBm6nZIrP6hRANCAAQLceCQ6HUBAbzuVQs2/EzvD59L1saf\n64/2XWwgmoQIpz9RzJfv9BCETux5EFkfeoyCg0A3+jbTZNESm+jeVp55\n-----END PRIVATE KEY-----"
+  }
 }
