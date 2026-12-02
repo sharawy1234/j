@@ -1355,4 +1355,8 @@
     "deviceId": "2d78df3a63fe38b4",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQg4Mwg9IdWQg69XXTQ\nOlIkn8pp0p60VwKXPxnWB1/rT8mhRANCAAS8/v/HiecX2rYUmqobq8BPCc4ulkIo\n/XQcVMHRK44RpN84FzusAYZwj6nZAOJ9rPIyWDLQBh5/LNYEvz8sZ5+l\n-----END PRIVATE KEY-----"
   }
+,  "aymanabouzaid343@gmail.com": {
+    "deviceId": "8812c226c1a5e042",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgCjxygJWnLQ1+2UEN\nKFPxNvl49tp+PMYuHGhax/90DGmhRANCAARntEptVjbCqh3Edq73txv37ysJHY30\nF84FGNcvq77TMe9V0Nb1PHX1VeRWGw5hYN+e2l+Niy+8d8buIx0zYj6C\n-----END PRIVATE KEY-----"
+  }
 }
