@@ -1347,4 +1347,8 @@
     "deviceId": "56764f262726a60e",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgEjTLRlfhfXB04reY\nvtoD4oxvtcFGbTHfxUEWpjDwFsyhRANCAAQGiE39WLse+3rEzXsmQCNXShSj2Hwk\nzXJ1HBPegm5b5fNLXSQKw9FI+DushL6MBOj9PQ1ZjVl8MSIms5nXlcTQ\n-----END PRIVATE KEY-----"
   }
+,  "hamdikassem@outlook.com": {
+    "deviceId": "5cc33882c08e11c3",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQghv9YEX1FUb2VO3yM\nhAgjN8blJ3HtykaUgmFKMWgyAcOhRANCAATv5oKygy6Io2wmC1uMZY8bM9T10+8t\nsYJpsjyzrVMUSJbO6jEKalAT5wFIyRP8tSEIF62xtGccLcjaUUJ+Op5Z\n-----END PRIVATE KEY-----"
+  }
 }
