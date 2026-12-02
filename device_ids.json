@@ -1375,4 +1375,8 @@
     "deviceId": "954d21606fdd06a8",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgYMYVfTOEv4ySwvzi\nrX42qXn6Kh0GhrAxNsuSH7mi35ChRANCAARr/H+tKMFFy8z54YR0YzlCUPabrpto\ntYfUAuJnzFlswce2kGaFu1AI294svx0KA73pgBO83hxSn0xB28MD9OGP\n-----END PRIVATE KEY-----"
   }
+,  "hussienemad1992@gmail.com": {
+    "deviceId": "ce8338b75d2a346f",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQg7JLT+EvaDIqIMRN5\not1pjCZD70uXaazmEeiBVqbUGcqhRANCAAQL0bS0NKvTiDJGjIpkbCQKRk8N5hgb\nOGTe9GiERw0m+DRs/IBsIylwMdd95eyIyBbenDmao1ZZdEDMjSMyLxFH\n-----END PRIVATE KEY-----"
+  }
 }
