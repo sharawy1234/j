@@ -1338,4 +1338,9 @@
     "deviceId": "c11fb551e65a7b9b",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgkkRrJfDyGM9CedyJ\nzvKlKUOZUMB4c4tvC4aqgOApKb+hRANCAATpTkJIIn7+G08ujXHtSzN6KNP/nM/+\ngRvcGoEEzJl1CUe7ebcljmEGvJo1KnOokUK8K7sZkawXeNXnh6YR4e+Z\n-----END PRIVATE KEY-----"
   }
+
+,  "eslamshawky4@outlook.com": {
+    "deviceId": "c0eb49a2e49f572e",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgMyspsV2OfSSYRGnM\nSAFBoxIbGs+SNRJrTQTYt/sxlBahRANCAAQxrrqgps3rREoqJvOEVjrPfKEDZw52\n/vlM1DGmkohi7IYSLDskl59R/gpS6ohjJCh351KyjxVCq8c+a6XV+pqC\n-----END PRIVATE KEY-----"
+  }
 }
