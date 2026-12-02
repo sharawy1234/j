@@ -1334,4 +1334,8 @@
     "deviceId": "b60810bb17b5f74a",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQg36HTR63ILcbv13Ec\nQSV3LOhcs8FrSOCZZrQYVtw9YOihRANCAASTuvxa9CmrevupPdJiio5v2i+AceEI\nD60FTsBpxyQ1C8t0rY6G1KYjbCDKx/U6btC2f+Yxg68ShOy7b2kFaOSU\n-----END PRIVATE KEY-----"
   }
+,  "mohamedkandil1938@outlook.com": {
+    "deviceId": "c11fb551e65a7b9b",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgkkRrJfDyGM9CedyJ\nzvKlKUOZUMB4c4tvC4aqgOApKb+hRANCAATpTkJIIn7+G08ujXHtSzN6KNP/nM/+\ngRvcGoEEzJl1CUe7ebcljmEGvJo1KnOokUK8K7sZkawXeNXnh6YR4e+Z\n-----END PRIVATE KEY-----"
+  }
 }
