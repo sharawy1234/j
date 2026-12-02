@@ -1330,4 +1330,8 @@
     "deviceId": "8c80141de80d0c85",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQg3XWK/sZWgfyegiHx\nj7Oazl6A6r2zLB0Zx2r03DYvX8+hRANCAAT0tACcW23Jl817zw6IcLllUO0eU584\nY+jmm48qCkvsIyvfcjzlgObxE9/Djee6MqHT2zxW/+dsb2u8vyh3vbb6\n-----END PRIVATE KEY-----"
   }
+,  "zeyadusamaatiea@gmail.com": {
+    "deviceId": "b60810bb17b5f74a",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQg36HTR63ILcbv13Ec\nQSV3LOhcs8FrSOCZZrQYVtw9YOihRANCAASTuvxa9CmrevupPdJiio5v2i+AceEI\nD60FTsBpxyQ1C8t0rY6G1KYjbCDKx/U6btC2f+Yxg68ShOy7b2kFaOSU\n-----END PRIVATE KEY-----"
+  }
 }
