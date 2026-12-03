@@ -1428,4 +1428,8 @@
     "deviceId": "1acc1b6338cde68d",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgjNZ/o1usaXW1IWcm\nRcaDINAWIE7DPiweleBf+Znxar2hRANCAAQf+5cUXe/ZfaPcvUriXx6aZCE0Tjhy\naO0CTuvS/N1t9BSeUTYnxKDpB8glxbMcaP71L48HYNVHqaJavBU25z55\n-----END PRIVATE KEY-----"
   }
+,  "ayaaya315315@gmail.com": {
+    "deviceId": "11b5bd02115f0717",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgJh1jBc4v9NdoWIaG\nvt40viZQiGKOrgkR1NxXPTYuRoyhRANCAAT2rJxu3faOWmEfWqGb333ATbHXdK5m\nXETI6thxBF0bYWU1RE7Uf1+XBP8U+WvhYORGeYsly2+v6yglQTXpfnXf\n-----END PRIVATE KEY-----"
+  }
 }
