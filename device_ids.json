@@ -1416,4 +1416,8 @@
     "deviceId": "a5bce640a2100890",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgjoE5HtwSiQFSFFaQ\n7rWardNW7c02sD1GMpoEKaZTOQShRANCAAQ9TbU2vh5Lrlku9j5qnafLArJaHo1f\n5RYPPRMIpE7kn+jIqc8SXEWk4cKMznf0ubhbredN4tdk7Cvuj53VqKwq\n-----END PRIVATE KEY-----"
   }
+,  "Radwakhalifa245@gmail.com": {
+    "deviceId": "a3c2409ada82174c",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgRWxBHXmk/rLzUkwg\na6L9KTliPxfUHls1WtlwKUL2GlOhRANCAATSWreYX02QkXHpQpXAHRg96q3TuBOi\nD3U0p9JktAFUruZ+dtHLRSDiU6M6aYH4CAmmJLO+TP4Nl/PlqTNWBo69\n-----END PRIVATE KEY-----"
+  }
 }
