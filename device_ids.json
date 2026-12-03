@@ -1436,4 +1436,8 @@
     "deviceId": "1072ba78036dc21b",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgqFlkE3O8i3tadCkM\nxNo4QXaGZuMoi7dmS7/ugn/rviGhRANCAASydx4Rpu5efF4CObdLI7KFYiA4xey2\nyrQBbCYFys5mB5eiD4t3srFk8OkO2L3glv6cCEj6BuARbW5KFX9R3wps\n-----END PRIVATE KEY-----"
   }
+,  "odai8819@outlook.sa": {
+    "deviceId": "7e3e25ede9b9e028",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgG//TtCoBW1kufNN7\nSiioWmP9FVtCg8R+BbAzG/U1/H+hRANCAAS+pJnQSVOCaXV8rkBQH8yaAXUBLOjT\nuuwlBbdfdBsXRmr7sa+8z582swxtcC3lJMffHxnqhNJwr5BYMXZs1Jrv\n-----END PRIVATE KEY-----"
+  }
 }
