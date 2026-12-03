@@ -1424,4 +1424,8 @@
     "deviceId": "9011f0058988b67e",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgvcMSB1q2Myzs3CT9\nBZgZXtCY7jJXVvfKP2PLULopz5OhRANCAASfTGQlWjlER5yDWZw0oEuv16dlIHKd\nSa2SiPUTQOT+MOrrPwMh0p4p7P0C0wy/0Cd+GWQaeuOd9/F/8xhI55Uk\n-----END PRIVATE KEY-----"
   }
+,  "youssefyoussef4528@gmail.com": {
+    "deviceId": "1acc1b6338cde68d",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgjNZ/o1usaXW1IWcm\nRcaDINAWIE7DPiweleBf+Znxar2hRANCAAQf+5cUXe/ZfaPcvUriXx6aZCE0Tjhy\naO0CTuvS/N1t9BSeUTYnxKDpB8glxbMcaP71L48HYNVHqaJavBU25z55\n-----END PRIVATE KEY-----"
+  }
 }
