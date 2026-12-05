@@ -1460,5 +1460,8 @@
   },  "gehadmahmoud@proton.me": {
     "deviceId": "d966e327889e9b07",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgRZ7nHpWcD0KGsMln\ndzu/ILgCGiB+pGgAm9QCwWXUrv2hRANCAATVwutQfTRlcwww2+hnZ7b2jlgLajVc\n3ZvF0i722nzbNgH5FUJLk8tUa4smLG0z6LjYAJxtrWR6acbtrzx4ShMW\n-----END PRIVATE KEY-----"
+  },  "anaskanaber@proton.me": {
+    "deviceId": "cc96665e2438fb0a",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQg5nJtQA7ablYo3fZQ\n3fRCmkKFOGsSFY1H42AUQ8t6m4ShRANCAAToNTr2IEYAxdHorTaSaywWUVgYNN6h\n98+UbRQqTxGjxNYc/4ybaII9q87xWuqnGI9Grn2Y64nBUPZWoeWqMzEF\n-----END PRIVATE KEY-----"
   }
 }
