@@ -1442,5 +1442,8 @@
   },  "rahimelshafey6@gmail.com": {
     "deviceId": "78e4950a9f3c6c98",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgtJgu6Q9Rjd0G+KAN\naitx95nZ4UomHP+kvAG8JKU4O/WhRANCAARqmYtvKaGhxqcU2TWwn+N6I1CqFV7F\ncm6AnOrXt97vCiqigG2r26ExRhbOIAoi0PD/AWBAe7HV+NFxRYaY4ip5\n-----END PRIVATE KEY-----"
+  },  "ISLAM.AZZAM22@outlook.com": {
+    "deviceId": "c10b621c734c3246",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQg2R02X8m9v4S1PWWf\nmzkheTDviGt4RFGE9Ijc3mupEOehRANCAAQ1kJ5BkhuuTMKzLzSVkemHzk980kHN\nD5D9tK+uqAdIiiW0iIXNN3YsJ7XS7eFMGNAcua9jTNoMuL2Nc103+x0L\n-----END PRIVATE KEY-----"
   }
 }
