@@ -1469,5 +1469,8 @@
   },  "haniinadel@outlook.com": {
     "deviceId": "941e119ff94ed446",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQg9Lzmsr08FULyoS3A\n1WJq3CEsGypxX6pYgLH8B782JluhRANCAAT9fp6C6eK4Wt2u1gVbyQH+NyZvfnQx\nUTA6wNAcikQ19KHJoWYa6RAoY6fJjNCI7easUe+elsxGp8RofKnWa1Lr\n-----END PRIVATE KEY-----"
+  },  "celinemohameed@outlook.com": {
+    "deviceId": "f7fb87f8722b2760",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQghj2S65PuKbBqN5qZ\nlphyjk1hqVYzbkFPMpGO4dns8wmhRANCAATdO7mmbkc0obYmxEqmAM/iPyzPzzNG\nMvEHSq64kWgNJeq36V+Hl2Is4rqK9/MEcdTVqwYAjl9RI3QYSb4ExIuy\n-----END PRIVATE KEY-----"
   }
 }
