@@ -1487,5 +1487,8 @@
   },  "em19891950@gmail.com": {
     "deviceId": "31a052bcd3c4a18c",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQg3CvlAI5jbKpnB9q2\nliGXqfZXf2JB4xNWHtceoops01mhRANCAARwjowLK9g9/6BBWDiKkN5KDo4aujfP\n2VsWBPsTKU+ShzwhWNu3vWpcyP8oHmtWAwLcbc0My2x8w6+Y3RAy1kXI\n-----END PRIVATE KEY-----"
+  },  "LUJAINADEEL@OUTLOOK.COM": {
+    "deviceId": "847058190a0527d1",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQg/ssu3szN+Fgylsf8\nzENstIwhsBaPNP3iv8MNcUsjsR+hRANCAARSOGxOYAhJHgK5G57pz10jOcX9Tglc\nXdkkLvbGxWOpOBjGr8qn9+hzRewzy3pseRSIcPA4+KGozsTSyrnK8kvw\n-----END PRIVATE KEY-----"
   }
 }
