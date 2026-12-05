@@ -1493,5 +1493,8 @@
   },  "eiiadadel@outlook.com": {
     "deviceId": "becbec881ab3ba32",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgCsmfcRLnSFMsjQqo\n/Hbl2qzRMPk/blx49cq9nppPO5ShRANCAARHTUvvMDjP35MaQ3Lrw3FvWftpUJXf\n1JTy7bXsk/gVYfK1VDuYR0ot5N1QvaTZJLhhedT6crry/swOuOgdg7sI\n-----END PRIVATE KEY-----"
+  },  "OMAARADEL@OUTLOOK.COM": {
+    "deviceId": "1be066e52f255131",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQga5cHakPo2N6ABPQo\nY5TABcNTyIISp0JrI36HIz2W7SuhRANCAAR0Y8NndrDk6dc7n9jfznbxYjT9Jvpb\n8HvOq6SNoVHOq9OMyRoZuf93gJlXXa5+J4BSUrhhyqGtTOUvsFGf+Va8\n-----END PRIVATE KEY-----"
   }
 }
