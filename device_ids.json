@@ -1550,4 +1550,8 @@
     "deviceId": "1048a169b23a5f1c",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgFl3IqFSz+G3wZh35\nSKWFkQdJkLOTyXliD61+1IyLdC6hRANCAARTm7k9h9DhqaRD+L4kjjChD1gF5Nxl\nOdRYQf0hP3o1CRAlIUwAca15XCX3IpqzvdbGIPxIZd90WqKU97QiMtJQ\n-----END PRIVATE KEY-----"
   }
+,  "mahmoud.has88@outlook.com": {
+    "deviceId": "a38db8d03627a2b2",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgEdfqtuKnmwkcLs0w\nxTuf4fkCAQZN+XPG7mRlgSYZcHihRANCAAR6BL1lg+GQbvsuJuBdoXkSILrKA/1h\nbHkXZR00lOf9//yLXqchQXnBb4gwpq/buIODRB2iiFce3IEB4L8zBmea\n-----END PRIVATE KEY-----"
+  }
 }
