@@ -1504,4 +1504,9 @@
     "deviceId": "cbdcab5e7e7fba21",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgBF8Z2n9NLIYFLe+M\nzCGSahyp3rQ7ItDAtsgpUog72uWhRANCAARpVA+2NvnqeSzUKhuXVyyGyWU2Vyao\nsQph2UufQqYaTZvbBF4TSmxcY/y1S6CiM9JeJBVi0AAc4nr/07MpsCNQ\n-----END PRIVATE KEY-----"
   }
+
+,  "osama.shahda936@outlook.com": {
+    "deviceId": "da6da9757b60a172",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgJRHqzfb1qcdFjf3U\nnOSiB9qmGeMRvRJlT8VGLhHXbdmhRANCAASEqrTMlhEW5tcPXkzi+XqyygSm7oX+\nbPbEGiMZH+LwkkDlV5RoPhKriXr0LOCkZKxbyeAcs9hLX7b7O0GH3LxO\n-----END PRIVATE KEY-----"
+  }
 }
