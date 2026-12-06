@@ -1517,4 +1517,8 @@
     "deviceId": "eea6835f4bd7abef",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgk/PMjtgfbznhpm5h\nYsbvsHV/jkXJr0fb38yO9uD+FJ2hRANCAAR1sP7R7+pb6I57tm9Heyt94ruUPTaq\n6HWOaKDQeP2PxXddqYhts0qse3omNsJ55shlouNnTxU9CZZqbf6dijyP\n-----END PRIVATE KEY-----"
   }
+,  "abdelfadil.soltan386@outlook.com": {
+    "deviceId": "a1b01f06cd383132",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQg0ut6aXNYOVoQXrkO\n2sge9BvyTfeD6ewzrZCHyxGcc+qhRANCAAQsSISezvYwqf44cniLK5uPXIL3cd1p\nuxidVNfLGPQWlw3Gr+JNbw4TQUFEYGoPN5LEBro29B1DlQL7T8c4/t2Q\n-----END PRIVATE KEY-----"
+  }
 }
