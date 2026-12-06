@@ -1558,4 +1558,8 @@
     "deviceId": "28a759a2e70a51a0",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQg0tDECpl5rM9NBQQK\nHC0cPDKYm6DUoWRc7WgRYetL0oChRANCAAS0qp2w8NN+zSijQLyE4C7yQPnVfhqp\nlNBa0Rf2ZxjuQsTNk38PshybzZNHj/rN3BtYALepcYwqX4IB2MPvqgUa\n-----END PRIVATE KEY-----"
   }
+,  "hashem.eltantawi7548@outlook.com": {
+    "deviceId": "520b811af5496e02",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgwirrUIRt4o1qsPFd\nij5cK1QyoW+Leo5NNej9w/MQzGChRANCAARC1/rPS1x7pVlPWLV45XEJVuaPKVyB\nvNCow3H6QAOpE+ey8UFyrYjMWLejCeZ6N2h8aELrvawN4SZoinleSGy2\n-----END PRIVATE KEY-----"
+  }
 }
