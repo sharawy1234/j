@@ -1525,4 +1525,8 @@
     "deviceId": "02cac3b1b2012ed8",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgMnGMdI1SaA4rztjp\ncIVAJgYVGcpqvQZxzL766mUF+ZShRANCAAT0ymMo1yu/ScRZTcNgJ472Pnlt/uzH\n8HHuWJBMT+/V///1SU7PqZIejbgMHU8VTqBI/BtLz9wDlQGF3o68E5XD\n-----END PRIVATE KEY-----"
   }
+,  "nahed44boraey@outlook.sa": {
+    "deviceId": "d27a8e3734b18679",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgY/rdvAmPDdQSXCNd\ng1RyQGkksLFl/b3FcpB5yibaGTShRANCAASqZyQe82/fGe0GZSMDXQx1rhMDY5rp\nSWJt96eOO4naTm2gVKWcGuM8xaz+S4nq5kMf0P63MMGMgu8lnIqLy4ox\n-----END PRIVATE KEY-----"
+  }
 }
