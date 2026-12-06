@@ -1500,4 +1500,8 @@
     "deviceId": "c8756b085f6921e2",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgU+R9pfK4ibpcRgiL\nD6i1Pea0cPzyjWatIqMSycx/1jmhRANCAAQZ6490tVN//k0/XBh4KOZsXvpnX7my\n1H9FMdamUkTWOvj+O4XWbjswRDERCF04MK5nxTKf1UYCUZ91Cy5NfTxB\n-----END PRIVATE KEY-----"
   }
+,  "mohamed100ayman@hotmail.com": {
+    "deviceId": "cbdcab5e7e7fba21",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgBF8Z2n9NLIYFLe+M\nzCGSahyp3rQ7ItDAtsgpUog72uWhRANCAARpVA+2NvnqeSzUKhuXVyyGyWU2Vyao\nsQph2UufQqYaTZvbBF4TSmxcY/y1S6CiM9JeJBVi0AAc4nr/07MpsCNQ\n-----END PRIVATE KEY-----"
+  }
 }
