@@ -1554,4 +1554,8 @@
     "deviceId": "a38db8d03627a2b2",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgEdfqtuKnmwkcLs0w\nxTuf4fkCAQZN+XPG7mRlgSYZcHihRANCAAR6BL1lg+GQbvsuJuBdoXkSILrKA/1h\nbHkXZR00lOf9//yLXqchQXnBb4gwpq/buIODRB2iiFce3IEB4L8zBmea\n-----END PRIVATE KEY-----"
   }
+,  "mohamed.shoeir353@outlook.com": {
+    "deviceId": "28a759a2e70a51a0",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQg0tDECpl5rM9NBQQK\nHC0cPDKYm6DUoWRc7WgRYetL0oChRANCAAS0qp2w8NN+zSijQLyE4C7yQPnVfhqp\nlNBa0Rf2ZxjuQsTNk38PshybzZNHj/rN3BtYALepcYwqX4IB2MPvqgUa\n-----END PRIVATE KEY-----"
+  }
 }
