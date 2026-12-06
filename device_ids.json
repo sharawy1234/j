@@ -1542,4 +1542,8 @@
     "deviceId": "bc172d19c84fe39d",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgoXS9qlDhJiIrXGnJ\nK5fRaA7fmBL3Mx4ppb9aL2yXAzehRANCAARGBV/NfOc/nDieodv5/yHMOpaiPSmQ\nTNvcUJsuMfpFE0rZqeKymHts7oIKp157Bvyp+Tny+Mk3H93beASz7OW+\n-----END PRIVATE KEY-----"
   }
+,  "khaled.soltan1277@outlook.com": {
+    "deviceId": "b09522b0df3db9c2",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgg/hpIJMMG6w/maz4\n6CMoLZTDtD0di00sDBmiuZ7Ifg+hRANCAARI0kAa2Ox7LqCl7JRgLaVNvaXTC3FQ\nAX3RAL+rNJzYqJUJGu1jSdXLSdHPCAWCQakX4qVI2EJMeq4SnZnUd8Le\n-----END PRIVATE KEY-----"
+  }
 }
