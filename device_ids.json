@@ -1534,4 +1534,8 @@
     "deviceId": "b7d8beb442d9cc91",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQg8AM68TrB6gjQbpCk\nehnn+V8zaMJ6Z3EqHO3TNtbqo+ahRANCAAThVDcIGYM/gD9Oqc4tMPq75kc+d0/H\nOK6f1u5kab2D6VWxoFHuF4cpYXzkDqbp95kTvbVUVNdv2oBCPd7MsYM5\n-----END PRIVATE KEY-----"
   }
+,  "abd.mohssen999@outlook.com": {
+    "deviceId": "a556e5d4c23627c1",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQghXt11qu4xXOIDDFz\nosg619G+7wv0xmCQ4UOG9jvb9HehRANCAATq5e2nhb2VtKg//ejyCLjHSykw60s9\nD4j6ITekYuyobgahnDEd0VUTAGhWt5Swqs/5f8iTQ+5Ytff1BSrFzYxq\n-----END PRIVATE KEY-----"
+  }
 }
