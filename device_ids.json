@@ -1562,4 +1562,8 @@
     "deviceId": "520b811af5496e02",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgwirrUIRt4o1qsPFd\nij5cK1QyoW+Leo5NNej9w/MQzGChRANCAARC1/rPS1x7pVlPWLV45XEJVuaPKVyB\nvNCow3H6QAOpE+ey8UFyrYjMWLejCeZ6N2h8aELrvawN4SZoinleSGy2\n-----END PRIVATE KEY-----"
   }
+,  "refaat.ebied218@outlook.com": {
+    "deviceId": "5fbc9ca43f469653",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgQzMToYkymAGn3ECR\nlu7a8RiLAOwq5rjkisEMpciikWehRANCAAQzhM6+vgb3qzyQqnQRlsnmNJK1flWM\nEOAdFdv6hCA8W/ixtv000EthcdoCSyOix+7HAtW073/2C4G8Dn7/MvYE\n-----END PRIVATE KEY-----"
+  }
 }
