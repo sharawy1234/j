@@ -1538,4 +1538,8 @@
     "deviceId": "a556e5d4c23627c1",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQghXt11qu4xXOIDDFz\nosg619G+7wv0xmCQ4UOG9jvb9HehRANCAATq5e2nhb2VtKg//ejyCLjHSykw60s9\nD4j6ITekYuyobgahnDEd0VUTAGhWt5Swqs/5f8iTQ+5Ytff1BSrFzYxq\n-----END PRIVATE KEY-----"
   }
+,  "ayman.khalil424@outlook.com": {
+    "deviceId": "bc172d19c84fe39d",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgoXS9qlDhJiIrXGnJ\nK5fRaA7fmBL3Mx4ppb9aL2yXAzehRANCAARGBV/NfOc/nDieodv5/yHMOpaiPSmQ\nTNvcUJsuMfpFE0rZqeKymHts7oIKp157Bvyp+Tny+Mk3H93beASz7OW+\n-----END PRIVATE KEY-----"
+  }
 }
