@@ -1573,4 +1573,8 @@
     "deviceId": "68aec618898bd378",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgo/ZtGU3mKJOfjyLo\nG5YuDM98zc1NYdVXY7F5bN7NWZqhRANCAARtqPJixL8tT1mYVnFe3PqGlWX3nRB0\nTgrbzc5O8SfnSmOu6+0bSxf3Ser4Q+3rrp8R5JSguBxjqlutUPTrs4pw\n-----END PRIVATE KEY-----"
   }
+,  "gamalelmihy1@gmail.com": {
+    "deviceId": "13f4d11a117c472a",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgyQQ7BVUN4IQ9+oqS\nN7bTo6ywDC+i5b542goNC2qRnwehRANCAASkMgLwbRAzScA7pdPWSo+kf7xSwosD\no1/VvK5bHJSFykJZBCwo5az6M0j+oFX8SRuncPs8/5UxvtklZU/jAuw3\n-----END PRIVATE KEY-----"
+  }
 }
