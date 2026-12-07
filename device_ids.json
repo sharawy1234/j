@@ -1577,4 +1577,8 @@
     "deviceId": "13f4d11a117c472a",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgyQQ7BVUN4IQ9+oqS\nN7bTo6ywDC+i5b542goNC2qRnwehRANCAASkMgLwbRAzScA7pdPWSo+kf7xSwosD\no1/VvK5bHJSFykJZBCwo5az6M0j+oFX8SRuncPs8/5UxvtklZU/jAuw3\n-----END PRIVATE KEY-----"
   }
+,  "yahia.diaai.1996@outlook.com": {
+    "deviceId": "cd98d3fca0b7ec8f",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgNRCoQRLIstYGEsBg\nuYB+JMQWB4TU4wLFhygSFvMmg+2hRANCAARGM8eoJzByerNx8CqsOlZu2Ozp6iqL\nnTtrhGj0vkW0e68u9/kvbcYKuMrj/SrFIcXHHKMFqd3wwt6lWWFbY/wJ\n-----END PRIVATE KEY-----"
+  }
 }
