@@ -1581,4 +1581,8 @@
     "deviceId": "cd98d3fca0b7ec8f",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgNRCoQRLIstYGEsBg\nuYB+JMQWB4TU4wLFhygSFvMmg+2hRANCAARGM8eoJzByerNx8CqsOlZu2Ozp6iqL\nnTtrhGj0vkW0e68u9/kvbcYKuMrj/SrFIcXHHKMFqd3wwt6lWWFbY/wJ\n-----END PRIVATE KEY-----"
   }
+,  "ibrahim.gaber79@outlook.com": {
+    "deviceId": "26f9fa243e55fb18",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgzT+OcX8ghcrsQUXO\nzB3qlvWtQG5eIUnx7YC0Dq5vDtShRANCAASa/t9qzw3RZo87UkO6UqwMN4R1d3z5\n1zB6UFSpGcymgubWeK5kweIYitoiDm773qCgmxCOVjIf29AEYvNDpMlw\n-----END PRIVATE KEY-----"
+  }
 }
