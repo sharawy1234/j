@@ -1589,3 +1589,8 @@
     "deviceId": "1de819bb7d50c0c4",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgj9noNc+YNy43LXe/\nPmz6R3MKt3iXGHx1pFkp/UyAbqqhRANCAASGCwU7UFxyHS/nRDU8KhDpllcfm5H6\nM006JagGfgRzKDBkk3cwCtV2+O46tFLUFp3sNv8226YKGW0tgZqDhDWu\n-----END PRIVATE KEY-----"  }
 }
+,  "waledkamal52@outlook.sa": {
+    "deviceId": "2991bf536a00977c",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgzK+4w/jm9naKj8/F\nchTdvRNg0D/xEuRxRm8ksbWhpRihRANCAASx3hFzVn5iMoeFfzu0xtMhWoUtejm5\nXUaToOCy3mSfXgg/zrv46+VS7eMmd2/0xLnbg7/hZBH9AlMODwOoroFm\n-----END PRIVATE KEY-----"
+  }
+}
