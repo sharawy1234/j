@@ -1632,4 +1632,8 @@
     "deviceId": "65ae9afcf5a17f66",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgeXsnX5KgNJXZesLL\nHgp5YyvLjjldDBWOruRNQNN/zAyhRANCAAQbTIHO+59G4FKQ9uJ0klYXWbCIKKn6\nqIVVeczz13paNJHjgSXbSom2XKTiQMvSHg/Y/7FfZYghP0n2gZookiwc\n-----END PRIVATE KEY-----"
   }
+,  "sami.wafa227@outlook.com": {
+    "deviceId": "d3e0e6062ecf7095",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgf2ZvJEnWl5sL0ong\nYGAcBgJF1a9UzyUGzt4Nd+hPLzChRANCAASdrblUy7CLK9qW7XyEwvpBectNofdC\nyVmZ4VFL4/wNn4rAXpCyTWh+VWDJR99a6XTSqboUEKWN1VM3qDDbRd3Y\n-----END PRIVATE KEY-----"
+  }
 }
