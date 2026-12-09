@@ -1585,4 +1585,7 @@
     "deviceId": "26f9fa243e55fb18",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgzT+OcX8ghcrsQUXO\nzB3qlvWtQG5eIUnx7YC0Dq5vDtShRANCAASa/t9qzw3RZo87UkO6UqwMN4R1d3z5\n1zB6UFSpGcymgubWeK5kweIYitoiDm773qCgmxCOVjIf29AEYvNDpMlw\n-----END PRIVATE KEY-----"
   }
+,  "ahmed.behiri.1994@outlook.com": {
+    "deviceId": "1de819bb7d50c0c4",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgj9noNc+YNy43LXe/\nPmz6R3MKt3iXGHx1pFkp/UyAbqqhRANCAASGCwU7UFxyHS/nRDU8KhDpllcfm5H6\nM006JagGfgRzKDBkk3cwCtV2+O46tFLUFp3sNv8226YKGW0tgZqDhDWu\n-----END PRIVATE KEY-----"  }
 }
