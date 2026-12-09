@@ -1597,4 +1597,8 @@
     "deviceId": "f2e4052d093f4d2b",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgSMQNmC2OYJR8x4gs\n6V4iG07jJtNOP0eoRTIVC/5LJtihRANCAATd7oFx+05F8n1ISeae0dP1YOx/HeJU\njBMC7qx5b5DOYWCTjWGurnJQPO3f6ejjbzBqwawyn4IVW7v+C3ajMfhN\n-----END PRIVATE KEY-----"
   }
+,  "rabiehussein842004@gmail.com": {
+    "deviceId": "f56c1ef249992827",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQg6lhjhdrQvD2EK3pX\n9u5ZnNfQANCVU8rtP8LTdc6G1WuhRANCAARZovoc4LplBXu2XHvayUxjD+JTqNSh\nheGhhCNIOsdaCm8OtA4KiMdC5K9ZDezsSTGbkxaJQn62zS0mJ3j/Dr3x\n-----END PRIVATE KEY-----"
+  }
 }
