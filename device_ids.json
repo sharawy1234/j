@@ -1605,4 +1605,8 @@
     "deviceId": "96c9e03871d25759",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQglMutY6wog5LMn93x\noDMUrgMprbgZYm99qStur1E81S6hRANCAASbqDA+ODlEHENyvs9NxQquMq+kpuV9\nNGPlmVnnfjHaNUV7Z5CZJmNoOI5qVG2R3CpR2nmo8XWmJzcwc2nG08vX\n-----END PRIVATE KEY-----"
   }
+,  "AhmedShahin78@protonmail.com": {
+    "deviceId": "c4832599d2983a37",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgset0mDWlckdkrHcv\nLayPBLJzrnfG7GANuKa+l3KMUZGhRANCAATPu4IU7BrHay9OCZoG5LyxMeYqnBLA\nvb71TzzEx9GHJkNm9um/T+CEPDZsrENYe6jCMEGqCUxyBMHvr23Z+aFX\n-----END PRIVATE KEY-----"
+  }
 }
