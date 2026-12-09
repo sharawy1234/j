@@ -1636,4 +1636,8 @@
     "deviceId": "d3e0e6062ecf7095",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgf2ZvJEnWl5sL0ong\nYGAcBgJF1a9UzyUGzt4Nd+hPLzChRANCAASdrblUy7CLK9qW7XyEwvpBectNofdC\nyVmZ4VFL4/wNn4rAXpCyTWh+VWDJR99a6XTSqboUEKWN1VM3qDDbRd3Y\n-----END PRIVATE KEY-----"
   }
+,  "sherineyounes1@proton.me": {
+    "deviceId": "c31504baebbe3a58",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQg1Wws+4mq5w6GTIlD\n3RIdAdYPdN468xRzkOiJOxhoDgGhRANCAAStrHVg7p6+h0HGMwPFklpK6J6kCt4/\nFlNbDQBGDClMknkpSE5b71iObL0bfrl3mXKONFtXRCShAO4F5kFNWEQr\n-----END PRIVATE KEY-----"
+  }
 }
