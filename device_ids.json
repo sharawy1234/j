@@ -1593,4 +1593,8 @@
     "deviceId": "2991bf536a00977c",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgzK+4w/jm9naKj8/F\nchTdvRNg0D/xEuRxRm8ksbWhpRihRANCAASx3hFzVn5iMoeFfzu0xtMhWoUtejm5\nXUaToOCy3mSfXgg/zrv46+VS7eMmd2/0xLnbg7/hZBH9AlMODwOoroFm\n-----END PRIVATE KEY-----"
   }
+,  "hashem.bahgat.1995@outlook.com": {
+    "deviceId": "f2e4052d093f4d2b",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgSMQNmC2OYJR8x4gs\n6V4iG07jJtNOP0eoRTIVC/5LJtihRANCAATd7oFx+05F8n1ISeae0dP1YOx/HeJU\njBMC7qx5b5DOYWCTjWGurnJQPO3f6ejjbzBqwawyn4IVW7v+C3ajMfhN\n-----END PRIVATE KEY-----"
+  }
 }
