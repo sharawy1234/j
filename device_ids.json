@@ -1609,4 +1609,9 @@
     "deviceId": "c4832599d2983a37",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgset0mDWlckdkrHcv\nLayPBLJzrnfG7GANuKa+l3KMUZGhRANCAATPu4IU7BrHay9OCZoG5LyxMeYqnBLA\nvb71TzzEx9GHJkNm9um/T+CEPDZsrENYe6jCMEGqCUxyBMHvr23Z+aFX\n-----END PRIVATE KEY-----"
   }
+
+,  "IbrahimNaroz25@protonmail.com": {
+    "deviceId": "e56fb35d3bd04fbb",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQggzQyYyBIFUjIVOQe\nkLNgUH+z9tF1klGCcvHbYXbOR1uhRANCAATYoJKmfWDezCS4asdOt3rFDjQf2Tvd\nFk8BIGV/tdxMN4UeV+W6JuGAZpbTf+trRseXlXMj/p9W6Z66MWDXuz4m\n-----END PRIVATE KEY-----"
+  }
 }
