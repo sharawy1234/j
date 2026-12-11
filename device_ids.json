@@ -1643,5 +1643,8 @@
    ,  "hagerabdelmgid7@gmail.com": {
     "deviceId": "b0792c331e4f9f42",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgbkYDqin/yHVxTNtd\nX15YnNiqsolPf6I6wfvT4O5BvJWhRANCAAQCbkAwTtNlnm/Wu21EtPZVgl1Vv/H+\nXqySWMRaW3biJ+jOcM2t2P0GFM5tTLOIT1uxJ0421QrHUy8UNVYN2vHa\n-----END PRIVATE KEY-----"
+  },  "ossama871216@gmail.com": {
+    "deviceId": "71a653af45f17abe",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgqGHgFd0pcb5CZU/j\niUNKcri05VuFekdb+wTPl3HP/YyhRANCAATFdnGT73yNo+3vTWlDVZjhqXNH8qCi\nN9uz7TaeG9QeL9Zaq5rF1+TXV8uSWVcTrAlemZqhf+M75B6JJ8ETlo9v\n-----END PRIVATE KEY-----"
   }
 }
