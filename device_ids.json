@@ -1647,4 +1647,8 @@
     "deviceId": "71a653af45f17abe",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgqGHgFd0pcb5CZU/j\niUNKcri05VuFekdb+wTPl3HP/YyhRANCAATFdnGT73yNo+3vTWlDVZjhqXNH8qCi\nN9uz7TaeG9QeL9Zaq5rF1+TXV8uSWVcTrAlemZqhf+M75B6JJ8ETlo9v\n-----END PRIVATE KEY-----"
   }
+,  "HaniKandil678@outlook.com": {
+    "deviceId": "60d15c159ee78fee",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQg5nhkokA1hfKTUmeH\n79e2UADSie2GFclV6gFzbMWIVMahRANCAATZORw1DzmYLLLFZBpwRFKvYQN/AqCj\na0bq7CtlH+59hRhUZUBJrWwU0dHQq07tohZUQ6haDv6oV1DM7pCaExpw\n-----END PRIVATE KEY-----"
+  }
 }
