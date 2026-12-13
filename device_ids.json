@@ -1651,4 +1651,8 @@
     "deviceId": "60d15c159ee78fee",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQg5nhkokA1hfKTUmeH\n79e2UADSie2GFclV6gFzbMWIVMahRANCAATZORw1DzmYLLLFZBpwRFKvYQN/AqCj\na0bq7CtlH+59hRhUZUBJrWwU0dHQq07tohZUQ6haDv6oV1DM7pCaExpw\n-----END PRIVATE KEY-----"
   }
+,  "bakhomious_ginde1978@yahoo.com": {
+    "deviceId": "57ae8caccae622d7",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQg4uscvRmPLthIb5cO\nCqdWfryNy/mFlmy+cZ3vBv7Ai5ChRANCAAQHl4WdWfclv8rzm5RrBCcC3qOJFXPL\nFrVoTt5vHCwIFVIzUJ6qvm3+jXIT/jiYvmP4mygkkbQvjtw+vpr2n6pY\n-----END PRIVATE KEY-----"
+  }
 }
