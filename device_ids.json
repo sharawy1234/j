@@ -1672,5 +1672,8 @@
   },  "mahmoud19111994@outlook.sa": {
     "deviceId": "2423fc75e7098c9f",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgR6WNPAcv08PFtQFj\nIaEwKiTjRPjBNX/DMMzK7muY/6OhRANCAATbeO/v072J4iNsWOK26EVrfOPSVvqF\nwVnxgtBKAq9/a5QpjRFbMVufUymRxTXYw5xYBUoCAp08i8iKYp2eNOa1\n-----END PRIVATE KEY-----"
+  },  "saidfarag1981@hotmail.com": {
+    "deviceId": "07e3257c8b699115",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgKjDr7zdHVbMy8fdr\nZ/kZp9tHwCYORB7XceLgS0iCzUqhRANCAAQv72FhSH3laeBN7rB2CuuvJp21rJRC\nUGJgczWOW0nrBqjag0XSI8i5otyOQVmDPQxT4D8uaPSDjXu7WMYei+Wr\n-----END PRIVATE KEY-----"
   }
 }
