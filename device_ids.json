@@ -1678,5 +1678,8 @@
   } ,"adamnegm1@outlook.com": {
     "deviceId": "f6e1c15f81a43107",
       "PrivateKey": "-----BEGIN PRIVATE KEY-----\nMEECAQAwEwYHKoZIzj0CAQYIKoZIzj0DAQcEJzAlAgEBBCCvyiq7jAiiMxj0KUwu\nIt5aC3qbMlRbf/YTlOx4u/cjnA==\n-----END PRIVATE KEY-----"
+  },  "AnasKanaber7777@protonmail.com": {
+    "deviceId": "dbfbed60a47ea0a2",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQg2lXRH/hyCEP/3AU6\nnE/sm36Idi4AsgU2o6BXto0vCYehRANCAARcc25I2+abBgVOm1WFaxo8SsvDwlwP\nziJ/Gy5vLqRPFw+fMi0rwjpRMiO3mLH9Gv76mVZm3eMyDSoGrZRNDQkg\n-----END PRIVATE KEY-----"
   }
 }
