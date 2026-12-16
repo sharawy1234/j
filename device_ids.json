@@ -1676,4 +1676,8 @@
     "deviceId": "07e3257c8b699115",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgKjDr7zdHVbMy8fdr\nZ/kZp9tHwCYORB7XceLgS0iCzUqhRANCAAQv72FhSH3laeBN7rB2CuuvJp21rJRC\nUGJgczWOW0nrBqjag0XSI8i5otyOQVmDPQxT4D8uaPSDjXu7WMYei+Wr\n-----END PRIVATE KEY-----"
   }
+    ,"adamnegm1@outlook.com",: {
+    "deviceId": "f6e1c15f81a43107",
+      "PrivateKey": "-----BEGIN PRIVATE KEY-----\nMEECAQAwEwYHKoZIzj0CAQYIKoZIzj0DAQcEJzAlAgEBBCCvyiq7jAiiMxj0KUwu\nIt5aC3qbMlRbf/YTlOx4u/cjnA==\n-----END PRIVATE KEY-----"
+  }
 }
