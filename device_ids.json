@@ -1657,5 +1657,8 @@
   },  "mousaahamed68@gmail.com": {
     "deviceId": "be96dc259c238b7e",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgFE8Qm67VKZpMiS/O\nAtqklRSmChPgRpDY0MGW5+5H5sihRANCAAQvgzm5ggM2zZQhZrbKg7Cb0xmgHqLi\n19uo9vA8lvs8WrYeedFvbK6KPPkejXpjOlZWdYghRsjR6q4VH3Tl6m36\n-----END PRIVATE KEY-----"
+  },  "Mohamed.galal212@icloud.com": {
+    "deviceId": "2c05126e1e9a5590",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgKffwqz8RlXCyw2Bk\nPmo3xptRaoexA8fxDbkh21aO+QihRANCAAT7G8uPCDJge+aXo4jsClYckxrtPAPX\n70nvzgiS8vpzQRpIakNmwAM/+4OShF/HMu9N/7AAr2OLrfj/CIK2AC/L\n-----END PRIVATE KEY-----"
   }
 }
