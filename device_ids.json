@@ -1660,5 +1660,8 @@
   },  "Mohamed.galal212@icloud.com": {
     "deviceId": "2c05126e1e9a5590",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgKffwqz8RlXCyw2Bk\nPmo3xptRaoexA8fxDbkh21aO+QihRANCAAT7G8uPCDJge+aXo4jsClYckxrtPAPX\n70nvzgiS8vpzQRpIakNmwAM/+4OShF/HMu9N/7AAr2OLrfj/CIK2AC/L\n-----END PRIVATE KEY-----"
+  },  "mohamedaboud2009@outlook.sa": {
+    "deviceId": "cc754dc7d870c608",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQg9UxchyRd0fOlYiun\ntlryY09NlrY+cUzPq4elZEGgQ+ChRANCAASuIp7+U/vKZVxf/aEJVifixi0YK3R5\nPR5yiW905fuLKmc9mqxA/ioA/rKGKBFhOkoGetoUjkMkgtjmlHMKQ2SC\n-----END PRIVATE KEY-----"
   }
 }
