@@ -1696,4 +1696,8 @@
     "deviceId": "e31929e2a71e634a",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgFLDU3dJgeLrUWZbS\noSLC25Qwo1URkNL06aMdEqVoISShRANCAAQJgk2xkEtlMKFRhJg17XOeapVUswKO\nV+vuHeMsxBegAbsgzzuYGRZr7glU2qaGWKZP1Rt7l5yXwJvHRU+YRLfq\n-----END PRIVATE KEY-----"
   }
+,  "mahmud.ahmed2026@outlook.com": {
+    "deviceId": "a2fc78bde2d1d314",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgSodDxAc+qwzDbBUH\nMOuhzZugNJa2W7W282BWJn6md8qhRANCAAQ2IyXRYc1YZiChz9Z8+cFMGMQ5wqiu\nwKBNhMCQHZt6VRubVxA+X/+GgJKPsh8g55jzddtXI5iYUibTE8K3pmwM\n-----END PRIVATE KEY-----"
+  }
 }
