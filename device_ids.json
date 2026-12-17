@@ -1706,4 +1706,8 @@
     "deviceId": "dec287e433f50d40",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgPKSIvUS6q1iN5ub+\nACWhOM0oGMgod8mxNnI1OSl+vSehRANCAAS3BHiCB1XgD5dEBPYK9ExpTWgT/C4S\nIMDoerZzE18gGnSkpQtXuUNAuGmtpXMruTiaoArxbTk9SxpPZ912KGCm\n-----END PRIVATE KEY-----"
   }
+ , "ismaeilayyad2005@outlook.com": {
+    "deviceId": "6526bb32d80db42e",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgHMTt0hnC8S+PX1J\nDCQR85N/iaaLPNbGS43z0l8ovXyqhRANCAASQjn5CLCxh6fSv4MLsor5cGyKr\n5gYaIlvR3G/JgQlRIF/U5y9gLRN1FemBrco6u5aE+6rOzZ3M8FNVoPpHituU\n-----END PRIVATE KEY-----"
+  }
 }
