@@ -1692,4 +1692,8 @@
     "deviceId": "081d02543d74aea6",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgxxr9fl/uatWjSlOY\nvCYKr37BtZMqgLwqSqmr++dTP0WhRANCAARl7T/ZXJ3/B1D3PzOasFB77UZoIzHh\n4c0rMlUi4dKEZ2TSljLtxRjgqPP/btZx7v2I9UKqRgRrL4gQ5Ed98UfI\n-----END PRIVATE KEY-----"
   }
+,  "ibrahim606salih@gmail.com": {
+    "deviceId": "e31929e2a71e634a",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgFLDU3dJgeLrUWZbS\noSLC25Qwo1URkNL06aMdEqVoISShRANCAAQJgk2xkEtlMKFRhJg17XOeapVUswKO\nV+vuHeMsxBegAbsgzzuYGRZr7glU2qaGWKZP1Rt7l5yXwJvHRU+YRLfq\n-----END PRIVATE KEY-----"
+  }
 }
