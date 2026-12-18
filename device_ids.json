@@ -1710,4 +1710,8 @@
     "deviceId": "6526bb32d80db42e",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgHMTt0hnC8S+PX1J\nDCQR85N/iaaLPNbGS43z0l8ovXyqhRANCAASQjn5CLCxh6fSv4MLsor5cGyKr\n5gYaIlvR3G/JgQlRIF/U5y9gLRN1FemBrco6u5aE+6rOzZ3M8FNVoPpHituU\n-----END PRIVATE KEY-----"
   }
+,  "amrfathi18998@gmail.com": {
+    "deviceId": "c656e5ead701fa6a",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQg615xdpL2CyL6HJDf\n7v7+hHe+d4Ru+3tFf6tzXAMmm4WhRANCAASFSyGEQE8FXJD/+9fq9+Kz2srOJ525\nOldmf4H+rBRMrKXeISJ8gIttziDfrJomAiptfBNudLESCuKj5IEbYA3u\n-----END PRIVATE KEY-----"
+  }
 }
