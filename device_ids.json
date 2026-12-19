@@ -1717,4 +1717,8 @@
     "deviceId": "9677b9140dae1c64",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgvUeAEt6Hjdzw/F5N\nw8XFmQSN4eQdk62jP3DkPMoH+Z6hRANCAATyBgvy23GoHDJRFLg8xOJkEZSAD+t7\nB4erlHRO5uzLx0Raxp5o65y+Hq8Rs5UUlikPpdo00ZnWvtpmPGUwKw3y\n-----END PRIVATE KEY-----"
   }
+,  "AzmyHelal111@protonmail.com": {
+    "deviceId": "02b1e5ce0c6c31ef",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgyPQc4HuEFbMcVm//\nsq74ECND4Zmcrx0qyaq7Af7NCQ2hRANCAASPPem7Vkrf0o3/3UafNBuzUTeMZFtF\nSPVAvqHhf5TYU4XhjIgv3F1gwPZcaj7lzQpKQ+D6ITRUzepV//nEDskv\n-----END PRIVATE KEY-----"
+  }
 }
