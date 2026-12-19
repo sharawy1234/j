@@ -1729,4 +1729,8 @@
     "deviceId": "18fe1ce52258817f",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgFv6o6ZQtraEGdynO\nwBDOY9nkEYjokL0OLuyJ6nTNGWGhRANCAATgQJiZvdwLZY96RjGaPA+uCMvfhrOf\nWEak9RKsXEkRbewecHoieQT9h78r9hYsrq3MmJDyyQzKt6nqPe8zyOil\n-----END PRIVATE KEY-----"
   }
+,  "MahmoudElghandour776@protonmail.com": {
+    "deviceId": "7df458616d113187",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgS/TCTtfL6J5mG37h\nmPWOuEoYW4uhzesh554K86YNm6mhRANCAAQZ9JCBkZnkrtiwr6K6BQfFchZvm9lM\n3dNGjnjsBJc/SIMBQ9LA6hcQoNnniRYXp8f4G1l1IisS8zSio/yno3ex\n-----END PRIVATE KEY-----"
+  }
 }
