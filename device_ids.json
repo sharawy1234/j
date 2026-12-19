@@ -1737,4 +1737,8 @@
     "deviceId": "ae85ee7e91a8c95f",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgdZnWLFhtmO7sj0YT\nVWMP9/l1twkAk3vFAxGQX6tbaMqhRANCAAR8i8K96SqllFM+eezdWECw8BGxhOyv\nQMB/t62KvGCkwe9qYGRTQKFQkGDNdsbxFybOR7VAe5jN5dkFMX6D93y1\n-----END PRIVATE KEY-----"
   }
+,  "haniadli299@gmail.com": {
+    "deviceId": "22b07043db883a59",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgPlFhECgKnwL4fj9x\nkol4eiWGwLptaZC9YhXoJjSVcRahRANCAASy9OHfhzV36HRBMrqXToCBXbtMzWpm\nkr+wnApybQ9gSPALPj23SQTyWSsX+9G4HGtZ2vV4y70EuSw6o+Ni+CUh\n-----END PRIVATE KEY-----"
+  }
 }
