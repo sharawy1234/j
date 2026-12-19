@@ -1725,4 +1725,8 @@
     "deviceId": "be7e9734cbd4bb83",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgTn6hy9xuB2W+im3Y\nk8tJWad5mWj3Guq7if4XSHJcfYChRANCAASqsg7328POn7oKKxIcHcW6aZkuwoxN\ndLWL4JgQ3KLy05Xc1lywe6LRqr5yjvkTk+kwa6Y+ZmjmhjNB1FjBxb/i\n-----END PRIVATE KEY-----"
   }
+,  "MahmoudShousha667@outlook.com": {
+    "deviceId": "18fe1ce52258817f",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgFv6o6ZQtraEGdynO\nwBDOY9nkEYjokL0OLuyJ6nTNGWGhRANCAATgQJiZvdwLZY96RjGaPA+uCMvfhrOf\nWEak9RKsXEkRbewecHoieQT9h78r9hYsrq3MmJDyyQzKt6nqPe8zyOil\n-----END PRIVATE KEY-----"
+  }
 }
