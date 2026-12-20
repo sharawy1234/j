@@ -1761,4 +1761,8 @@
     "deviceId": "d6340070e7142f32",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgOiGFePxqNP0PsrkQ\nXuliPkDrzBh0YTnDC9YpltNj2RKhRANCAATcZU1D4K6Vadu8aqKk+yrRlFlHf6e6\nv+AK8uPYWGhwDOuQvLG8Xcz+XxeAKVWz/rKVDoaZxfLkZtrCXLXlf7D9\n-----END PRIVATE KEY-----"
   }
+,  "ghonim1990@outlook.sa": {
+    "deviceId": "1ae1d169bf28d04e",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgVArPKDgZIiyQZ989\nbyYeEI0o3XVsaS8doa/fMqTYNnmhRANCAATZgIPRz/pRBJ51ojUdLzrrOo3avycK\nnqeVQ/VqufhBf+vn54OJRSYhGhblwWZlFTJnP1nlpDteZQ/cRoM/tIgh\n-----END PRIVATE KEY-----"
+  }
 }
