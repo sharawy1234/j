@@ -1749,4 +1749,8 @@
     "deviceId": "ee1f237bce5ca01b",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgJT+l8o0CHIeZGzMj\n90UoKdnZS6mmJrhJuL/y+QjS/8ShRANCAARklLVyuEUNTQFlh5tMCoB9TVwPwMNW\naW+IH2I9iHp1ld3AgWHGClCIdAr54QSMwXgXnFixZIxGJ+PZCmEVzR7h\n-----END PRIVATE KEY-----"
   }
+,  "tammer1583@outlook.sa": {
+    "deviceId": "5829b98113452b15",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgYWZ5JJtjD7PbIWNQ\n8lwmGsj7khKCQz4G+JOOHxGnOIahRANCAAQ5bcdbfoQLJmbWg2tbUmlR+JWzh5oR\nVJqVUThbfucjeWCkele0AgxghTuwBYbbUvFm8oAvAteKVyPHh4efIkYi\n-----END PRIVATE KEY-----"
+  }
 }
