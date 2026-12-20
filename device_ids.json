@@ -1753,4 +1753,8 @@
     "deviceId": "5829b98113452b15",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgYWZ5JJtjD7PbIWNQ\n8lwmGsj7khKCQz4G+JOOHxGnOIahRANCAAQ5bcdbfoQLJmbWg2tbUmlR+JWzh5oR\nVJqVUThbfucjeWCkele0AgxghTuwBYbbUvFm8oAvAteKVyPHh4efIkYi\n-----END PRIVATE KEY-----"
   }
+,  "IBRAHIMAHMED38@outlook.sa": {
+    "deviceId": "c7d5a93d328d361e",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgCLPz+H/P8HMYk6D6\nhcUMynWszw601Fn4bxFo25h5Rv2hRANCAASO+HjnrULgF4Glrbf20lQdFMWfXL3U\nNhglB+49suf8esXoMQnhg2lCA52lxhTKUHs2xAkTP1aIl8D90yTMXXL/\n-----END PRIVATE KEY-----"
+  }
 }
