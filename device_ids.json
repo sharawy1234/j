@@ -1789,4 +1789,8 @@
     "deviceId": "dc5a82764d434542",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgQWbGgwFPgXzb38hb\nE83jSqQhzwyY7XvayDVUWgR8iryhRANCAARsyks2SqEYSLs4TGbnjh4oaa6a1vVs\nPHlBp9DW8SlNfSI3bvjithiH5ZLuia/JPuYBY/tK1JRCexJCkKGRMc5v\n-----END PRIVATE KEY-----"
   }
+,  "AyatAbdelfattaah22@protonmail.com": {
+    "deviceId": "49bcf68d6d34ff91",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQg/xmBCfyNPp++O7Ao\nfT0m3HqIA6jjIgGh4gTe/p1BbNyhRANCAAR40WXVNXYEIj0qEy3do2BM08Kqlb0f\nf+sMjMMzIwpXxb3n7f7K8vEijq+0ZlBAEf4DvfqHoyoG3cJQ72pIpyUZ\n-----END PRIVATE KEY-----"
+  }
 }
