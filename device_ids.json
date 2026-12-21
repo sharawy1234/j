@@ -1785,4 +1785,8 @@
     "deviceId": "49149335c167009a",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgxzXUZDf/afKR0YCG\nZlBV3CnPIBbsRGoxaOh8f2qZOgyhRANCAATMPTvv/qFTebMKsshPfkdiFs4JHtdI\neohxxc3ADCMHSeZBFxoqEVphTZsUkggWeq4Bok3/p1GtJZOtlPY7XPaJ\n-----END PRIVATE KEY-----"
   }
+,  "MohamedMostafa58@protonmail.com": {
+    "deviceId": "dc5a82764d434542",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgQWbGgwFPgXzb38hb\nE83jSqQhzwyY7XvayDVUWgR8iryhRANCAARsyks2SqEYSLs4TGbnjh4oaa6a1vVs\nPHlBp9DW8SlNfSI3bvjithiH5ZLuia/JPuYBY/tK1JRCexJCkKGRMc5v\n-----END PRIVATE KEY-----"
+  }
 }
