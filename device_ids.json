@@ -1797,4 +1797,9 @@
     "deviceId": "0e89a5ab989c4001",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQg/ETpqqRO/qCssPF9\nXJMXC1yCNg3jYQkVFO5w4SXfe/KhRANCAARsATuOUMggrouLqggyMZbBCSqZ+unr\nIn1EgGQ/Z7Ypt5dTDo1B0u4LTb6Qk/tYqmojfXWZVImXNa06hVbTOSKc\n-----END PRIVATE KEY-----"
   }
+
+,  "EyadMoustafa44@outlook.com": {
+    "deviceId": "659754e9ea3d692f",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQg2r/IaLpr8021GkKA\nSb84Ua1VCYwDGocigLyBQo1pEYqhRANCAATTLweHF/vpsQlf2Uo6VyiGmQ5hyZNd\nkVnk3HzxDAXcBnZEmRovfqpfJXYYcPFNBgARRqdMPD9EhACWYS1rxDUT\n-----END PRIVATE KEY-----"
+  }
 }
