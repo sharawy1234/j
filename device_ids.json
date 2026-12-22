@@ -1810,4 +1810,8 @@
     "deviceId": "d1de4be95015738b",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQg4mzzu3nDVsaKeV6d\nMVKhNBZTcthvKbMk8xlKigpMH8mhRANCAAQU1CER/L1zfIlOCkR1okIl7esZvYsr\n7nDkJMKVtwHsbTbbfOMr0qBLx/A3pF7WaMfSe+CwNcNSwXvu0ZUttgSv\n-----END PRIVATE KEY-----"
   }
+,  "abbahmed2023@gmail.com": {
+    "deviceId": "320ccfec5e12ee89",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgBoipnsH4aDR/xXbA\nXIL4fOiWZOqy7X7h30nLtYDTfsChRANCAATimyqbXMO1jLbBKvFkXwiG3dkcUmgQ\njQifu8dZveEQ8E6s99jsdpDpyrwEWNJhBAgaBiPlhRCMbiRyTk4gPUN6\n-----END PRIVATE KEY-----"
+  }
  }
