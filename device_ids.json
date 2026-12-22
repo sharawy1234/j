@@ -1805,5 +1805,8 @@
  , "hananmoustafa1@outlook.com": {
     "deviceId": "d8496b53d5737d45",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgw2o+qeMPXPhDPCP07dHgs3AzMjf2MSpJbVw22p5Xqz6hRANCAAQUjlMQGyIhOR2OEBAfQc6pHBOYhCxwZLaeZiWqur/U+NSI37z5AHmbRfZHfJACu7Fp3CgWIfeARXhvW95swHjb\n-----END PRIVATE KEY-----"
-  }
+  }, "adamnegm1@outlook.com": {
+    "deviceId": "f6e1c15f81a43107",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMEECAQAwEwYHKoZIzj0CAQYIKoZIzj0DAQcEJzAlAgEBBCCvyiq7jAiiMxj0KUwu\nIt5aC3qbMlRbf/YTlOx4u/cjnA==\n-----END PRIVATE KEY-----"
 }
+ }
