@@ -1854,5 +1854,8 @@
   },  "afafwassef89@proton.me": {
     "deviceId": "96673d0d9862996a",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgtWulBuq9jWAuM4Le\n1DF5JVkvtlSQWdH6Eb9T4UAuroKhRANCAASmiwmHJVengG4jE0nhQuL3gdqfw/E9\nG2MbxcngkcqQFRDBo9CO7MKDfXcAdnTyupPtoSoWBN++o0Qbae42qk48\n-----END PRIVATE KEY-----"
+  },  "azmyhelal24@proton.me": {
+    "deviceId": "18f40569914839fc",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQg992XORG29WXGENXg\nz3CiUIRW20KRmD9DBCYYDkxsZm+hRANCAAR7vYCGV4O7ssbBZaV+oy15rZIZwl5X\nnm0NBuexDzanotjpc0PUkdOqY1InktWTbkUT2o2kfdrNJyoDNL0a5I/k\n-----END PRIVATE KEY-----"
   }
  }
