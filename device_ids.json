@@ -1818,7 +1818,8 @@
     "deviceId": "afa4c9b22aed9478",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgyKu4cmIVMJrxXaIJ\nhXsmLHFtfywYtHPnzMzifNhJX9ShRANCAAR3HCYeyuJxuhTwd90r5kIIpf3qBEr+\n0fYXyR8e4c0jaA8ekK/l4ibT0DtxNYWArSEEpdq76dHKXUE4LzKQWvP0\n-----END PRIVATE KEY-----"
   }
-  "deviceId": "f252026849d9a517",
-  "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgcsLD73aA0hUx/Arj/u+2f+BfV5suTXhk/VSG116tvxmhRANCAATFO/GOUyntDeZZ/v8PgiY1ebfOGFJgNiGeRWdk3SUqUvSBGt7r2K5RQJdgt oiNcyPZihLpWV3zhehDzZie+ntZ\n-----END PRIVATE KEY-----",
-}
+,  "emad.kia@outlook.it": {
+    "deviceId": "f252026849d9a517",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIB\nAQQgcsLD73aA0hUx/Arj/u+2f+BfV5suTXhk/\nVSG116tvxmhRANCAATFO/GOUyntDeZZ/\nv8PgiY1ebfOGFJgNiGeRWdk3SUqUvSBGt7r2K5RQJdgt\noiNcyPZihLpWV3zhehDzZie+ntZ\n-----END PRIVATE KEY-----"
+  }
  }
