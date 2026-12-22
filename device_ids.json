@@ -194,14 +194,7 @@
     "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIXX9gR/ocBJjBf7MzyybFf/lqfvPsc2AFYKCpmH+BTL6Wgl/DxCZ01CQQG1F4tfjl/b6ruMtMjQFTx7knPkREw==",
     "signedDeviceId": "kJXApZBTXfEvfUBZ",
     "firebaseToken": "oDo6W8SB:APA91b6qeWZtCb24zqzwzbxnqDqlA7i06DMttcYIg5dW3EsW_b3bh1W4bC6cTTxE8UzdkNtgzus25b93cI7mmlbD9yuo-OVgidiigaFDf6BAjfW_lg9SkNu8no3Mr0xwnJCGv5zp5BqTmPu8eh"
-  },
-  "islamayman327@gmail.com": {
-    "deviceId": "03cdb62608003ec1",
-    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgVSsq1RezZrQm4Nwm\niR5/TPjQuxTGoR0hnxlH5NWO+uWhRANCAARF46IO8BCYj+lV01Ayyox1rK4RnlvF\nmA9Cdy4hU7dLufWZaxM0HdZVPhy1xQhu5gaebZiMn9BzYP6xPvfcEsIq\n-----END PRIVATE KEY-----",
-    "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEReOiDvAQmI/pVdNQMsqMdayuEZ5bxZgPQncuIVO3S7n1mWsTNB3WVT4ctcUIbuYGnm2YjJ/Qc2D+sT733BLCKg==",
-    "signedDeviceId": "poZ55z-UIbOkAmr8",
-    "firebaseToken": "KbpGsrnf:APA91bPNqzxNI1rcBMq7Pn1f8AeUQmoRjZV3M-_qbYmHE0HiZzzGUNI7n2rUi5ERiuqQp3lQlTKKlOk8pYZN2BiBFZ9v3pVmylInxJF27sZGD_avchir0giVTcsfSYFDz3wjSNbEDEOovAUvVX"
-  },
+    },
   "hagerabdelazim@outlook.com": {
     "deviceId": "e7b5f7185bb8cba3",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgIrLB7KSwC09P32do\n2yXrk4irrNZCC0dmQkSKjMmc1zyhRANCAAQTMEdE7oHMU2CGJOMwE7XZvYrHhGGA\ngWBhEWtFL/r+eyVvKcJNrsfKAFXIQ+FUfRe7wLykEi8h4M8nVsBLIjdM\n-----END PRIVATE KEY-----",
