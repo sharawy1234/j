@@ -1809,4 +1809,8 @@
     "deviceId": "f6e1c15f81a43107",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMEECAQAwEwYHKoZIzj0CAQYIKoZIzj0DAQcEJzAlAgEBBCCvyiq7jAiiMxj0KUwu\nIt5aC3qbMlRbf/YTlOx4u/cjnA==\n-----END PRIVATE KEY-----"
 }
+,  "mariamelsayedelazab@outlook.com": {
+    "deviceId": "710d068d6c6ff6ff",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgyB2RAUYfOlmzSVpy\nayxO+ThxmwCgsk1QZsctaqb3bEWhRANCAARGWysfXKoxr5P5En4zWQmWxC+y99Pr\nSPSH5Zj+0QsrGFt8Xo5C1kSzjJJN8HPro5q6ijE3tfk34F1KXA+fZVKH\n-----END PRIVATE KEY-----"
+  }
  }
