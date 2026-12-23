@@ -1875,4 +1875,8 @@
     "deviceId": "bd4d5f94a5c130fe",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgJMK1x/7APwHEzXdh\nllTBcHl4FSgotd064Kyv6leO5EuhRANCAASblKeQd5T+DmUwSrHtgWm0HkeAygPM\n0xDRSXsfnvBNEVefMrDyj1JxmGZ/o6Qbt+CIIYeAAoy8HCERlL4S7HJd\n-----END PRIVATE KEY-----"
   }
+,  "MontasrElkouhy77@outlook.com": {
+    "deviceId": "86e713d0ddcc626b",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgX/qwGvA3Nnayjeav\n/9cD5cqWSj43t2S4X8G7eKGC2OWhRANCAAQXuiNd+Kk3UKyomDLQV/8eSpvYzeA4\nHcO4kyhaUmYtHCZ8xK0eAHfjZKo14Sd8RNZibzBpUr8UZrfRKLDtOsbA\n-----END PRIVATE KEY-----"
+  }
  }
