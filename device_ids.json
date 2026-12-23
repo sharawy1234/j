@@ -1870,4 +1870,9 @@
     "deviceId": "7af765c183418aed",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgg0LGna0ZpaNnePfd\nsT/TlvVLPUbHeaDynPx7zW2zxlOhRANCAAT2USiAsOULGjIXMPrOB0gN7GrPYLli\nrY7RYywbaq2pfwSQB3TcNPLiV2A/KfpTo6uAm37YtTqHFy+H415nDQrh\n-----END PRIVATE KEY-----"
   }
+
+,  "AyatAbdelfattah22@outlook.com": {
+    "deviceId": "bd4d5f94a5c130fe",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgJMK1x/7APwHEzXdh\nllTBcHl4FSgotd064Kyv6leO5EuhRANCAASblKeQd5T+DmUwSrHtgWm0HkeAygPM\n0xDRSXsfnvBNEVefMrDyj1JxmGZ/o6Qbt+CIIYeAAoy8HCERlL4S7HJd\n-----END PRIVATE KEY-----"
+  }
  }
