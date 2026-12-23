@@ -1866,4 +1866,8 @@
     "deviceId": "f3e4242a8549505a",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQguPbbRsi7aEZwFF12\nAGr3p8Wa4eJW73f+hu8hTAbGHsKhRANCAAS7rGPQ19pQr+zY6VNd/+1lp/EXdvdU\nYjYh1aowScbdnna9QLM6hKvGm0u81Tr4pD72DoJQBZU+hmxBAv1/UHUV\n-----END PRIVATE KEY-----"
   }
+,  "AzmyHelal222@outlook.com": {
+    "deviceId": "7af765c183418aed",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgg0LGna0ZpaNnePfd\nsT/TlvVLPUbHeaDynPx7zW2zxlOhRANCAAT2USiAsOULGjIXMPrOB0gN7GrPYLli\nrY7RYywbaq2pfwSQB3TcNPLiV2A/KfpTo6uAm37YtTqHFy+H415nDQrh\n-----END PRIVATE KEY-----"
+  }
  }
