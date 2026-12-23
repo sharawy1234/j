@@ -1862,4 +1862,8 @@
     "deviceId": "89b74cc0a90890dd",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgF+f7Z7rvSWEUfJys\nbZZeoJ7m1S9/+vviNN/dUCsNYV+hRANCAATIVfMJ0vHKNoDlmAqH1thzw6uTla2O\nCsm9fig7qTKAiRuE6rinfnUcELOjiM7Ef0UN6M97f7bbI0oSu8O+A13O\n-----END PRIVATE KEY-----"
   }
+,  "AfafWassef66@protonmail.com": {
+    "deviceId": "f3e4242a8549505a",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQguPbbRsi7aEZwFF12\nAGr3p8Wa4eJW73f+hu8hTAbGHsKhRANCAAS7rGPQ19pQr+zY6VNd/+1lp/EXdvdU\nYjYh1aowScbdnna9QLM6hKvGm0u81Tr4pD72DoJQBZU+hmxBAv1/UHUV\n-----END PRIVATE KEY-----"
+  }
  }
