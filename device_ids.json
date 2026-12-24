@@ -1883,5 +1883,8 @@
 ,  "MohamedMoustafa56@protonmail.com": {
     "deviceId": "c340f19c1287821f",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgpTfV7VJ06KGza4QR\nmKSz3O2xOuksydEPEaTRq9eopkWhRANCAARAg8QD48juL7Jnx/QYfZnp7JK3gkDc\nU2jetwrH4OhLA9VDBWHKqduCFqc6s2ZFijWz+FlHhYDgY6F6+w1jpDnv\n-----END PRIVATE KEY-----"
+  },  "rounaamohamed@outlook.com": {
+    "deviceId": "d2cdefb22845cc56",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMEECAQAwEwYHKoZIzj0CAQYIKoZIzj0DAQcEJzAlAgEBBCCZnwmFzBHJjJ+65q39\nUHMOltKxZrbRxqw0+Yxc5XQFIA==\n-----END PRIVATE KEY-----\n"
   }
  }
