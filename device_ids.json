@@ -1918,4 +1918,8 @@
     "deviceId": "3bbfb69c3a5e9b8d",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgM95bcpS01ph6DKEq\n69kpDPx//ii3f1SNe5tHzN4Z0FqhRANCAATcLiU+Xjxook5Ygisp/FcZkLGK9ESk\nQnKnQGy1gBlmEqfMiB+l+nZGSTQC89CNDJRtaUeHfpDhuHLNi/6Uyq9j\n-----END PRIVATE KEY-----"
   }
+,  "OmarAbdelrahman88@protonmail.com": {
+    "deviceId": "9450cc08b7e8115e",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQg4tjbFPDLalx55Yys\nyH7wa/m10KD4GDjylRXNHQ44wyWhRANCAAS6TwuXm1MTSndElAzdfVOQegVl2V3J\nXVLSDHvKqDrNy31sjkLil9ThS1b6hUqLi31rsvyLbcTgnCjn+MnNXKiq\n-----END PRIVATE KEY-----"
+  }
  }
