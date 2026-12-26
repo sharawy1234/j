@@ -1922,4 +1922,8 @@
     "deviceId": "9450cc08b7e8115e",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQg4tjbFPDLalx55Yys\nyH7wa/m10KD4GDjylRXNHQ44wyWhRANCAAS6TwuXm1MTSndElAzdfVOQegVl2V3J\nXVLSDHvKqDrNy31sjkLil9ThS1b6hUqLi31rsvyLbcTgnCjn+MnNXKiq\n-----END PRIVATE KEY-----"
   }
+,  "thabethamed605@gmail.com": {
+    "deviceId": "2730c3de897562f8",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQg1Q5H489yNH2NktBy\nMMxJP1uKedgvh1CnNib/ZjbbWDWhRANCAARZzjlF/mT58rn1+2CVUwiNc+1TozIT\ndvcxZUFq4zy5R1mrEWsC2NFjh2IntzJBh120Wn/ncyb5Tv0nl/cX59dk\n-----END PRIVATE KEY-----"
+  }
  }
