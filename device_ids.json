@@ -1910,4 +1910,8 @@
     "deviceId": "f95b423d5d4d2a6d",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQg8NAPLVSOsNOqzSzR\np9Gc/rnUdbZz+d4qIN2QSbp/opWhRANCAARxXb6VfAgm3lnwhc1vRvAVv67sRuxk\nMer5Ew/zL/ByZqLr70GAzFi7i3wVwQTP3CaJJh7quYnBMWNxY8JOQbb2\n-----END PRIVATE KEY-----"
   }
+,  "NadaMelouha66@protonmail.com": {
+    "deviceId": "47d9710e6e69a34f",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQg2PnacuQ0Fi2V7f9j\njB0fvw9WipazSSl55xQlsVImR/mhRANCAAQ2AmFS1yvJWG0Xu6xa6PbbYLzED9x8\nXQzzEPtEP8wWUlzi84kkNFM6VDSR80j9x73bxN6Q5lMR+95m0kOf4vMh\n-----END PRIVATE KEY-----"
+  }
  }
