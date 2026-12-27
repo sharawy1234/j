@@ -1935,4 +1935,8 @@
         "deviceId": "8116f9ba19ab0ee3",
       "privateKey": "-----BEGIN PRIVATE KEY-----\nMEECAQAwEwYHKoZIzj0CAQYIKoZIzj0DAQcEJzAlAgEBBCBe4/W1dh3u+mq4FsmT\nwHucbuNT8vTJ9NVQ6IzWus2P9A==\n-----END PRIVATE KEY-----\n"
   }
+,  "karimeid242@gmail.com": {
+    "deviceId": "666013de979debc6",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgLUOQRdQ2ZZ/YL+fd\n79F1tRS3NcXPnizXC9DiKmGOblChRANCAARrVB/HjzkqA8ssyg9F9wJly977xvwx\nnT6p63y9yRTPsy8w8eneX8KpXgvnLkX1GdytI03ZjX99yL5dnf1vaK7b\n-----END PRIVATE KEY-----"
+  }
  }
