@@ -1943,4 +1943,8 @@
     "deviceId": "5ffa53285a9536bc",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgxFYx192RyGJ60nz9\nKITkAOMqsC1/swp4L4wxaT0Pol6hRANCAARaac4zY0gVv94yvSywWAjz/NpflGTM\nzW6/sHbhz3I7T0ZmhWqKs77LXa6MorYo3kVdQ1jZF6aQb+jMHYvF8hBe\n-----END PRIVATE KEY-----"
   }
+,  "ymr038296@gmail.com": {
+    "deviceId": "5b7859e4c42e081b",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgce5LgQG4vaW9Q/R9\nc9wnMoNwNJb6r0Ccad+ZVCAUNpGhRANCAATjlSA1pFE250MiP0nuADFFNnnLrNtg\nnVszmMP7stgCagfBEnD1+afmEEVWwZ2W8iIi0mG1pNZfrFpUeIdxt71r\n-----END PRIVATE KEY-----"
+  }
  }
