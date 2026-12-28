@@ -1951,4 +1951,8 @@
     "deviceId": "7b5f21bd3faf6486",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgTe8cTc4FHuavUlpu\n1bnI9OAMGDnz7C6Wry2zmjPs+LKhRANCAATrNzRwAV+sUeAIzyy6eA8t76dOCpoi\nThmbSaxjBzXC50+O0HmAQmTp3kpnqnLMwizWWLbwQSrWcD7L27xlBJFO\n-----END PRIVATE KEY-----"
   }
+,  "MahmoudGhanem55@protonmail.com": {
+    "deviceId": "3972ad32d609a9c1",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgRrooSKWhE+1kXkml\nsEATBUiIb7Eh5MN3l0z2xWw/+gmhRANCAATxG7AdBTnMibSDHHk7gOH0StzBSywk\nwiecUYI1Q+Q2uSQnc7ir2JEl0P20YsZlbpOitNkPVj8N75tU3vccFaLQ\n-----END PRIVATE KEY-----"
+  }
  }
