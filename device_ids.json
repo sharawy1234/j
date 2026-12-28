@@ -1955,4 +1955,8 @@
     "deviceId": "3972ad32d609a9c1",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgRrooSKWhE+1kXkml\nsEATBUiIb7Eh5MN3l0z2xWw/+gmhRANCAATxG7AdBTnMibSDHHk7gOH0StzBSywk\nwiecUYI1Q+Q2uSQnc7ir2JEl0P20YsZlbpOitNkPVj8N75tU3vccFaLQ\n-----END PRIVATE KEY-----"
   }
+,  "shaimaaabouzeid711@gmail.com": {
+    "deviceId": "a7179effba0ee6e1",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgcEs259wlKhCO+5Rz\nRRi/ZYLnLOO8Yf2HAfcX1jEsJRGhRANCAATLp26gqilQ21hKsm24Eq5pnXxcuXbF\nQqaiXjxt8IBzRF5irPOHeZRX3k2dR1t2z8V9A55bC2AI1bSUU4+vRDv4\n-----END PRIVATE KEY-----"
+  }
  }
