@@ -1947,4 +1947,8 @@
     "deviceId": "5b7859e4c42e081b",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgce5LgQG4vaW9Q/R9\nc9wnMoNwNJb6r0Ccad+ZVCAUNpGhRANCAATjlSA1pFE250MiP0nuADFFNnnLrNtg\nnVszmMP7stgCagfBEnD1+afmEEVWwZ2W8iIi0mG1pNZfrFpUeIdxt71r\n-----END PRIVATE KEY-----"
   }
+,  "HassanElterka222@protonmail.com": {
+    "deviceId": "7b5f21bd3faf6486",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgTe8cTc4FHuavUlpu\n1bnI9OAMGDnz7C6Wry2zmjPs+LKhRANCAATrNzRwAV+sUeAIzyy6eA8t76dOCpoi\nThmbSaxjBzXC50+O0HmAQmTp3kpnqnLMwizWWLbwQSrWcD7L27xlBJFO\n-----END PRIVATE KEY-----"
+  }
  }
