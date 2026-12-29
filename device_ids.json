@@ -1959,4 +1959,8 @@
     "deviceId": "a7179effba0ee6e1",
     "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgcEs259wlKhCO+5Rz\nRRi/ZYLnLOO8Yf2HAfcX1jEsJRGhRANCAATLp26gqilQ21hKsm24Eq5pnXxcuXbF\nQqaiXjxt8IBzRF5irPOHeZRX3k2dR1t2z8V9A55bC2AI1bSUU4+vRDv4\n-----END PRIVATE KEY-----"
   }
+,  "ASHOUR.ELDANAF@outlook.com": {
+    "deviceId": "4976830d89e4acc3",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgmUm+HCIgcunZ2aAn\nC8Ryv7i2+0SsNTwoibxSznArYlmhRANCAASxXsKMHCVCXsgv3xEengFdjxZ5AQtB\nrNMMlvWPcEYj5O4mXlhRJUN/6MuGBgVc63rdKOqIkm4/E9JUhzagA84u\n-----END PRIVATE KEY-----"
+  }
  }
